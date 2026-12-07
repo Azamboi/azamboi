@@ -48,5 +48,5 @@ I am a **Computer Engineering student at Nordic International University (Tashke
 ---
 
 ### 📬 Connect With Me
-- **Telegram:** [@azambo1]
+- **Telegram:** [@kailes_web]
 - **Email:** [azamgadoyev21@gmail.com]
